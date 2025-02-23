@@ -743,6 +743,75 @@ progress {
   }
 }
 
+@media (max-width: 767px) {
+  .project-item div[style*="display: flex"] {
+    flex-direction: column !important;
+  }
+
+  .project-item .img-container {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .project-item img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .project-item,
+  .workshop-item {
+    flex-direction: column !important;
+  }
+
+  .img-container {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .project-item img,
+  .workshop-item img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .row .img-container {
+    margin-bottom: 15px;
+  }
+
+  .row img {
+    max-width: 80%;
+  }
+}
+
+@media (max-width: 767px) {
+  .subheading.mb-5 {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 20px;
+  }
+}
+
 .row {
   --bs-gutter-x: 1.5rem;
   --bs-gutter-y: 0;
